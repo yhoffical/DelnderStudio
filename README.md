@@ -1,14 +1,14 @@
-<p align="center"><img src="docs/brand/cover.webp" width="100%" alt="RuForma Studio — Build animated models on Android and Windows. Export rigs and animation as FBX or GLB."></p>
+<p align="center"><img src="docs/delnderstudio.svg" width="100%" alt="DelnderStudio — Build animated models on Android and Windows. Export rigs and animation as FBX or GLB."></p>
 
 <p align="center"><strong>Build animated models on Android and Windows. Export rigs and animation as FBX or GLB.</strong></p>
 
+> **Fork status:** This repository contains the website, documentation, and release workflows only; it does not include the Android or Windows app source or build artifacts. Download links below still lead to the original RuForma Studio releases, not DelnderStudio builds.
+
 <p align="center">
-  <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio-Standalone.apk"><img src="docs/brand/android.png" alt="Download RuForma Studio for Android (ARM64 + ARM32)" width="230"></a>
-  <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio-Windows-x64.zip"><img src="docs/brand/windows.png" alt="Download RuForma Studio for Windows (x64 ZIP)" width="230"></a>
-  <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio.ipa"><img src="docs/brand/ios.svg" alt="Download the iOS 1.0.47 developer IPA · Signing required" width="230"></a>
+  <strong>DelnderStudio app packages are not available from this repository yet.</strong>
 </p>
 
-<p align="center"><a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio-Standalone.apk"><strong>Download Android APK</strong></a> &nbsp; · &nbsp; <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/latest">All downloads</a> &nbsp; · &nbsp; <a href="https://github.com/imnotnathan99-dev/IMO-Studio">IMO Studio ↗</a></p>
+<p align="center"><a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio-Standalone.apk"><strong>Original upstream Android APK</strong></a> &nbsp; · &nbsp; <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/latest">Original upstream downloads</a> &nbsp; · &nbsp; <a href="https://github.com/imnotnathan99-dev/IMO-Studio">IMO Studio ↗</a></p>
 
 <p align="center">
   <a href="https://github.com/imnotnathan99-dev/RuForma-Studio/releases/tag/v1.0.47">Release notes</a> &nbsp; · &nbsp;
@@ -19,7 +19,7 @@
   <a href="https://discord.gg/RjJZKQFVKd">Discord</a>
 </p>
 
-**New in 1.0.47** · Build arrays, align and space parts, apply six finishes, stagger keyframes and repeat animation sequences.
+**Original upstream v1.0.47 features** · Build arrays, align and space parts, apply six finishes, stagger keyframes and repeat animation sequences.
 
 **Installing on Android?** The Android button downloads the standalone APK for 32-bit and 64-bit ARM phones. If you use the original RuForma package, [download the original package update](https://github.com/imnotnathan99-dev/RuForma-Studio/releases/download/v1.0.47/RuForma-Studio.apk) to keep using the same project folder. Back up local projects before changing packages.
 
@@ -33,13 +33,13 @@
 2. Turn on **Selected objects only** to exclude other models. Meshes sharing the selected skeleton travel together.
 3. Save the file and import it through your target editor’s 3D importer. Check the armature and preview the timeline.
 
-FBX includes the mesh, UVs, material colors, bind pose, bone hierarchy, skin weights and object or joint animation. For embedded textures or bringing the rig back into RuForma, choose **GLB**. Keep the original **.real** project for editing.
+FBX includes the mesh, UVs, material colors, bind pose, bone hierarchy, skin weights and object or joint animation. For embedded textures or bringing the rig back into DelnderStudio, choose **GLB**. Keep the original **.real** project for editing.
 
 ## Export a scene as MP4
 
 1. Open **Animate → Scenes → Export scene as MP4**. Choose **Scene** to match the timeline or set a duration of up to four hours.
 2. Choose Wide, Tall or Square. Leave **Circle around the scene** off to follow your camera keys.
-3. Tap **Render MP4**. Keep RuForma open and leave room for the temporary video and the final copy. A long render can take hours. **Finish at current frame** ends it early.
+3. Tap **Render MP4**. Keep DelnderStudio open and leave room for the temporary video and the final copy. A long render can take hours. **Finish at current frame** ends it early.
 4. When the preview appears, tap **Save MP4**. On Android, choose **Downloads** in the system picker. Save before closing or rendering another video.
 
 ## Choose a workspace
@@ -63,7 +63,7 @@ FBX includes the mesh, UVs, material colors, bind pose, bone hierarchy, skin wei
 1. Choose **New project**, a rig template or **Import model**. Select **Auto** to work across languages.
 2. Use the left toolbar to select, add, duplicate or delete. **More → Workspace** opens Explorer, Properties and the full ribbon. The same menu has lighting and music controls.
 3. Tap **Animate** to edit keys. Tap **Scenes** in the same spot to capture camera angles, move shots to the playhead, adjust easing or switch between straight moves and orbits.
-4. Choose **Export** to save your work. GLB carries meshes, materials, bones, skin weights and motion. If a GLB has multiple clips, RuForma imports the first. Use **Save Keyframes** for a Roblox animation.
+4. Choose **Export** to save your work. GLB carries meshes, materials, bones, skin weights and motion. If a GLB has multiple clips, DelnderStudio imports the first. Use **Save Keyframes** for a Roblox animation.
 
 <details>
 <summary>Phone layouts</summary>
@@ -75,19 +75,19 @@ FBX includes the mesh, UVs, material colors, bind pose, bone hierarchy, skin wei
 
 ## Pair the editors
 
-1. Sign in to Roblox in [IMO Studio](https://github.com/imnotnathan99-dev/IMO-Studio). Tap **Pair RuForma** on mobile or open **MCP → RuForma**, then **Create & copy IMO code**.
-2. In [RuForma Studio](https://github.com/imnotnathan99-dev/RuForma-Studio), open **More → IMO Studio**. Choose **Paste IMO code** and **Send to IMO**.
-3. Return to the RuForma tab in IMO. Review the mesh, bone and animation counts, then choose **Insert into Workspace**.
+1. Sign in to Roblox in [IMO Studio](https://github.com/imnotnathan99-dev/IMO-Studio). Tap **Pair DelnderStudio** on mobile or open **MCP → DelnderStudio**, then **Create & copy IMO code**.
+2. In DelnderStudio, open **More → IMO Studio**. Choose **Paste IMO code** and **Send to IMO**.
+3. Return to the DelnderStudio tab in IMO. Review the mesh, bone and animation counts, then choose **Insert into Workspace**.
 
 Each private code accepts one visible scene up to 16 MiB and expires in 15 minutes. No pairing password or donation is required. [Transfer details](https://github.com/imnotnathan99-dev/IMO-Studio/tree/main/tools/ruforma-link)
 
 ## Connect an AI
 
-Open **Connect AI** on the home screen or **More → AI connections** in a project and choose **Copy link**. Add the private URL to the MCP settings of a compatible assistant, then approve the connection in RuForma. Choose **New link** if the URL is ever shared. To let an assistant send a model, first enter the IMO code and enable **Allow AI to send once**.
+Open **Connect AI** on the home screen or **More → AI connections** in a project and choose **Copy link**. Add the private URL to the MCP settings of a compatible assistant, then approve the connection in DelnderStudio. Choose **New link** if the URL is ever shared. To let an assistant send a model, first enter the IMO code and enable **Allow AI to send once**.
 
 ### Build with an assistant
 
-Try **“Build a brass diving helmet.”** Your connected assistant can choose proportions, finishes and details from that single line. Refresh the connection if `design_model` is missing. The assistant supplies the design and RuForma turns it into editable meshes.
+Try **“Build a brass diving helmet.”** Your connected assistant can choose proportions, finishes and details from that single line. Refresh the connection if `design_model` is missing. The assistant supplies the design and DelnderStudio turns it into editable meshes.
 
 <img src="docs/screenshots/helmet.webp" width="380" alt="Brass helmet with a barred blue faceplate, port guards and a flared collar">
 
@@ -110,7 +110,7 @@ Choose **Outdoor** for a clouded sky, distance haze and a matte baseplate. Chang
 <details>
 <summary>Try a small C++ or Python model</summary>
 
-The C++ modeling subset runs inside RuForma. It accepts a `void build()` block, simple typed variables, math and increasing integer loops. Native compilation, headers and external libraries are unavailable.
+The C++ modeling subset runs inside DelnderStudio. It accepts a `void build()` block, simple typed variables, math and increasing integer loops. Native compilation, headers and external libraries are unavailable.
 
 ```cpp
 void build() {
@@ -141,11 +141,11 @@ Keep the built-in IMO server selected during normal use. If it goes offline, ope
 - `https://ruforma-mcp.freefirebooyah82818.workers.dev`
 - `https://ruforma-mcp.forma-studio-68e629.workers.dev`
 
-Switching stops pending builds and clears approvals. Copy the newly generated private link into your AI client and approve the connection in RuForma. Keep private links out of screenshots and reports.
+Switching stops pending builds and clears approvals. Copy the newly generated private link into your AI client and approve the connection in DelnderStudio. Keep private links out of screenshots and reports.
 
-[Host your own MCP relay](https://github.com/imnotnathan99-dev/RuForma-Studio/tree/v1.0.47/mcp) · [GPL source for 1.0.47](https://github.com/imnotnathan99-dev/RuForma-Studio/tree/v1.0.47) · [Report a bug](https://github.com/imnotnathan99-dev/RuForma-Studio/issues)
+[Host your own MCP relay](https://github.com/imnotnathan99-dev/RuForma-Studio/tree/v1.0.47/mcp) · [Original GPL source for 1.0.47](https://github.com/imnotnathan99-dev/RuForma-Studio/tree/v1.0.47) · [Report a bug](https://github.com/yhoffical/DelnderStudio/issues)
 
-## Support RuForma Studio
+## Support DelnderStudio
 
 Scroll down to **Donate** on Home or open **More → Workspace → Donate** and choose **Generate QRIS**. A pixel heart appears on the device that created the QR when KiPay confirms payment. Donations to IMO Productions are optional.
 
@@ -153,7 +153,7 @@ Scroll down to **Donate** on Home or open **More → Workspace → Donate** and 
 
 ## Source for earlier releases
 
-For a GPL release, open [Releases](https://github.com/imnotnathan99-dev/RuForma-Studio/releases), select your installed version and download its source archive under **Assets**.
+For the original GPL release, open [RuForma Studio Releases](https://github.com/imnotnathan99-dev/RuForma-Studio/releases), select your installed version and download its source archive under **Assets**. This repository does not include that app source.
 
 ## Credits
 

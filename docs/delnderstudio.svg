@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276">
+<title>DelnderStudio • 3D editor</title>
+<defs>
+<radialGradient id="light" cx=".82" cy=".5" r=".48"><stop stop-color="#153d55"/><stop offset="1" stop-color="#09090c"/></radialGradient>
+<pattern id="grid" width="84" height="48" patternUnits="userSpaceOnUse"><path d="M0 0L84 48M0 48L84 0" fill="none" stroke="#92bcff" stroke-opacity=".16"/></pattern>
+<linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#c5ddff"/><stop offset="1" stop-color="#4886d4"/></linearGradient>
+</defs>
+<rect width="1200" height="276" rx="18" fill="url(#light)"/>
+<path d="M615 0H1200V276H615Z" fill="url(#grid)"/>
+<path fill="#92bcff" d="M54 56h44v6H54z"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="115" y="66" fill="#b9d5ff" font-size="19" font-weight="700" letter-spacing="4">3D EDITOR</text>
+<text x="48" y="160" fill="white" font-size="82" font-weight="800" letter-spacing="-3">Delnder<tspan fill="#92bcff">Studio</tspan></text>
+<text x="54" y="219" font-size="26" fill="#dedce3">Model, rig and animate your next scene.</text></g>
+<g transform="translate(955 138)" stroke-linejoin="round">
+<path d="M0-116L103-58V58L0 116L-103 58V-58Z M-103-58L0 0L103-58 M0 0V116" fill="none" stroke="#92bcff" stroke-width="2"/>
+<path d="M0-78L69-39L0 0L-69-39Z" fill="#c5ddff"/><path d="M0 0L-69-39V39L0 78Z" fill="url(#blue)"/><path d="M0 0L69-39V39L0 78Z" fill="#32639e"/>
+<text x="0" y="13" fill="#07101b" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800" text-anchor="middle">DS</text>
+<g fill="#fff"><circle cx="0" cy="-116" r="4"/><circle cx="103" cy="-58" r="4"/><circle cx="103" cy="58" r="4"/><circle cx="0" cy="116" r="4"/><circle cx="-103" cy="58" r="4"/><circle cx="-103" cy="-58" r="4"/></g></g></svg>
